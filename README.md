@@ -25,9 +25,13 @@ kxpack 是 Fabric 純客戶端優化整合包，配備比較低的電腦可以�
 
 ## 安裝教學
 
-用 Prism Launcher、MultiMC、Modrinth App 或 ATLauncher 都可以匯入。最簡單的方法是在啟動器裡從 Modrinth 搜尋 kxpack，選普通版匯入；需要的 Java 25 會自動下載（Prism），裝好啟動就能玩。
+可使用支援Modrinth的登入器安裝(如MultiMC、PrismLauncher)
+直接於Modrinth項目這邊搜尋"kxpack"，
+選好之後確認就能完成安裝。
+(例圖使用PrismLauncher)
+版本下拉選單記得選最新版普通版（標 Release 的那個），不要選到舊版或 masa 版。
 
-如果要手動裝 Java，記得裝 Java 25，推 Azul Zulu 或 Temurin。
+![Prism Launcher 搜尋 kxpack 安裝](https://cdn.modrinth.com/data/zRypbK9b/images/7c00c925984baf6fd3ffc6ff8533fcbaeeda3281.png)
 
 ## 常見問題 FAQ
 
@@ -35,7 +39,7 @@ kxpack 是 Fabric 純客戶端優化整合包，配備比較低的電腦可以�
 A：kxpack 以 Sodium、Lithium、FerriteCore 等優化模組為主，就是為了讓配備較差的電腦也能更順利地玩。不過實際順不順還是看你的電腦和遊戲設定，沒辦法保證每台都一樣。
 
 **Q：OptiFine 的功能在這裡有什麼替代？**
-A：作者沒用過 OptiFine，所以不拿來直接比較。常見對照是：光影用 Iris、連接材質用 Continuity、動態光源用 LambDynamicLights。
+A：光影用 Iris、連接材質用 Continuity、動態光源用 LambDynamicLights。
 
 **Q：怎麼安裝？**
 A：在 Prism Launcher、MultiMC、Modrinth App 或 ATLauncher 裡從 Modrinth 搜尋 kxpack，選普通版匯入，Java 會自動下載，啟動就能玩。
@@ -72,9 +76,10 @@ All mods and resource packs belong to their respective authors.
 
 ## Installation
 
-You can import kxpack in Prism Launcher, MultiMC, the Modrinth App, or ATLauncher. The easiest way is to search for kxpack on Modrinth from inside your launcher and import the regular version. Java 25 is downloaded automatically (in Prism), then just launch and play.
+You can install it with a launcher that supports Modrinth (such as MultiMC or Prism Launcher). Search for "kxpack" under the Modrinth section, select it, confirm, and the installation is done. (The example image uses Prism Launcher.)
+In the version dropdown, make sure to pick the latest regular version (the one marked Release), not an older version or the masa version.
 
-If you install Java manually, make sure it is Java 25. Azul Zulu or Temurin are recommended.
+![Searching for kxpack in Prism Launcher to install it](https://cdn.modrinth.com/data/zRypbK9b/images/7c00c925984baf6fd3ffc6ff8533fcbaeeda3281.png)
 
 ## FAQ
 
@@ -82,7 +87,7 @@ If you install Java manually, make sure it is Java 25. Azul Zulu or Temurin are 
 A: kxpack is built around optimization mods such as Sodium, Lithium, and FerriteCore, so lower-end computers can run the game more smoothly. How smooth it feels still depends on your computer and settings, so it will not be exactly the same on every machine.
 
 **Q: What replaces OptiFine features here?**
-A: The author has never used OptiFine, so this is not a direct comparison. The usual equivalents are Iris for shaders, Continuity for connected textures, and LambDynamicLights for dynamic lighting.
+A: Iris for shaders, Continuity for connected textures, and LambDynamicLights for dynamic lighting.
 
 **Q: How do I install it?**
 A: Search for kxpack on Modrinth in Prism Launcher, MultiMC, the Modrinth App, or ATLauncher, import the regular version, let Java download automatically, and launch the game.
