@@ -1,0 +1,35 @@
+# kxpack
+
+> Fabric 簡單優化整合包｜低配備順暢、不改玩法 Simple Fabric optimization modpack
+
+## 專案是什麼 / What this is
+
+kxpack 是 Fabric 純客戶端優化整合包，以 Sodium、Lithium、FerriteCore 等優化模組為主，再加上方便遊玩的輔助模組和可自行開關的資源包。配備比較低的電腦可以玩得順一點，配備好的電腦體驗也會更好，而且不改原本的玩法。需要 Java 25，Prism Launcher 會自動下載；手動裝 Java 推 Azul Zulu 或 Temurin。
+
+kxpack is a client-side Fabric optimization modpack built around Sodium, Lithium, and FerriteCore, plus gameplay-assistance mods and toggleable resource packs. It helps lower-end computers run Minecraft more smoothly, improves the experience on higher-end machines, and does not change how the game plays. It requires Java 25, which Prism Launcher downloads automatically; for a manual Java install, Azul Zulu or Temurin are recommended.
+
+## 適合誰 / Who it is for
+
+- 新手，或只想讓原版玩起來更順的人：裝普通版就好。
+- 低配備電腦玩家：kxpack 以 Sodium、Lithium、FerriteCore 為主，就是為了讓配備較差的電腦也能更順利地玩；實際順暢程度仍看電腦與設定。
+- 本來就在用 masa 系列工具的人：masa 版另外加了 Litematica、MiniHUD、Tweakeroo、Item Scroller 等進階功能。
+- 想找 OptiFine 替代的人：光影 Iris、連接材質 Continuity、動態光源 LambDynamicLights（作者沒用過 OptiFine）。
+- 想自己再加 mod 的人：可以，選對應 Minecraft 與 Fabric 版本即可。
+
+- New players, or anyone who just wants vanilla to run better: install the regular version.
+- Players on low-end PCs: kxpack is built around Sodium, Lithium, and FerriteCore so lower-end computers can run the game more smoothly; actual performance still depends on the machine and settings.
+- People who already use masa tools: the masa version adds Litematica, MiniHUD, Tweakeroo, Item Scroller, and other advanced tools.
+- People looking for OptiFine alternatives: Iris for shaders, Continuity for connected textures, LambDynamicLights for dynamic lighting (the author has never used OptiFine).
+- People who want to add their own mods: yes, just pick mods for the matching Minecraft and Fabric versions.
+
+## 安裝 / Installation
+
+在 Prism Launcher、MultiMC、Modrinth App 或 ATLauncher 裡從 Modrinth 搜尋 kxpack，選普通版匯入，Java 25 會自動下載（Prism），啟動就能玩。
+
+Search for kxpack on Modrinth in Prism Launcher, MultiMC, the Modrinth App, or ATLauncher, import the regular version, let Java 25 download automatically (in Prism), and launch the game.
+
+## 重要連結 / Links
+
+- Modrinth（下載）: https://modrinth.com/modpack/kxpack
+- GitHub: https://github.com/kkxant/kxpack
+- README: https://github.com/kkxant/kxpack/blob/main/README.md
